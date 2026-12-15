@@ -58,4 +58,10 @@
     <packageUrl regex="true">^pkg:npm/ejs@.*$</packageUrl>
     <vulnerabilityName>CVE-2023-29827</vulnerabilityName>
   </suppress>
+  <suppress>
+    <notes><![CDATA[ file name: jakarta.faces-2.3.21.jar ]]></notes>
+    <packageUrl regex="true">^pkg:maven/org\.glassfish/jakarta\.faces@.*$</packageUrl>
+    <vulnerabilityName>CVE-2026-46581</vulnerabilityName>
+    <!-- is used as an optional dependency -->
+  </suppress>
 </suppressions>
