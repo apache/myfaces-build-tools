@@ -48,4 +48,10 @@
     <cve>CVE-2020-29245</cve>
     <!-- jstl-api doesn't use dhowden/tag dependency-->
   </suppress>
+  <suppress>
+    <notes><![CDATA[ file name: jakarta.faces-4.0.32.jar ]]></notes>
+    <packageUrl regex="true">^pkg:maven/org\.glassfish/jakarta\.faces@.*$</packageUrl>
+    <vulnerabilityName>CVE-2026-46581</vulnerabilityName>
+    <!-- is used as an optional dependency -->
+  </suppress>
 </suppressions>
